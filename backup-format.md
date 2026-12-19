@@ -54,6 +54,7 @@ writes.
   "contactTypes": [],
   "checkDismissals": [],
   "plans": [],
+  "arrangeReminders": [],
   "tombstones": []
 }
 ```
@@ -81,6 +82,9 @@ writes.
 - `plans`: the planned meet-ups described below. Files written before these
   existed leave it out, and are read as having none. A version that does not
   know plans ignores the key: it neither imports nor deletes them.
+- `arrangeReminders`: the reminders to arrange a meet-up described below.
+  Files written before these existed leave it out, and are read as having
+  none. A version that does not know them ignores the key, as with plans.
 
 - `tombstones`: records of deletions, described below. Files written before
   these existed leave it out, and FriendButlr reads such a file as having none.
@@ -485,6 +489,32 @@ Deleting a person takes them out of every plan, and deletes a plan left with
 nobody. A plan the user said did not happen is deleted. Merging two people
 under Find duplicates puts the person kept in the other person's plans.
 
+## Reminders to arrange a meet-up
+
+A reminder, from Remind me to arrange, to get in touch with one or more people
+on a day to fix a meet-up whose date is not known yet:
+
+```
+{
+  "id": "7e2f3a4b-5c6d-4e7f-8a9b-0c1d2e3f4a5b",
+  "personIds": ["0b9f6c1e-4f5e-4c58-9d0e-2f1f5d1c7a11"],
+  "remindOn": "2027-01-08",
+  "note": "Dinner when she is back from Spain",
+  "createdAt": "2026-12-19T10:00:00.000Z",
+  "updatedAt": "2026-12-19T10:00:00.000Z"
+}
+```
+
+- `personIds`: the `id` of each person in it, at least one.
+- `remindOn`: the day of the reminder, as `YYYY-MM-DD`. Snooze a week moves it.
+- `note`: optional text.
+- `createdAt`: when it was added, as an ISO 8601 time in UTC.
+
+Done, and Plan the meet-up (which saves a plan in its place), delete it.
+Deleting a person takes them out of every one, and deletes one left with
+nobody; merging two people under Find duplicates puts the person kept in the
+other person's.
+
 ## Tombstones
 
 A tombstone records that a record was deleted, so that merging the file into
@@ -500,14 +530,14 @@ another device deletes it there too.
 
 - `table`: the array the record was in: `"people"`, `"dates"`, `"notes"`,
   `"recs"`, `"facts"`, `"links"`, `"photos"`, `"tags"`, `"personTags"`,
-  `"contactTypes"`, `"checkDismissals"` or `"plans"`.
+  `"contactTypes"`, `"checkDismissals"`, `"plans"` or `"arrangeReminders"`.
 - `id`: the `id` the record had.
 - `deletedAt`: when it was deleted, as an ISO 8601 time in UTC.
 
 Deleting a person writes a tombstone for the person and one for each of
 their dates, notes, recommendations, pinned facts, links, photo, `personTags`
-and `checkDismissals` records, and takes them out of their plans (a plan left
-with nobody is deleted, with a tombstone). Removing a photo writes a tombstone for it. Tombstones
+and `checkDismissals` records, and takes them out of their plans and
+reminders to arrange (one left with nobody is deleted, with a tombstone). Removing a photo writes a tombstone for it. Tombstones
 older than 365 days are left out of the file and forgotten by the device.
 
 ## What import checks
@@ -550,6 +580,10 @@ fails is rejected whole.
   `personIds` that is a non-empty array of non-empty strings, a `time` that,
   if present, is `HH:MM`, a `place` and `note` that, if present, are strings,
   and a non-empty `loggedAt` if present.
+- `arrangeReminders`, when present, is an array of objects, each with a
+  non-empty `id` and `createdAt`, a `remindOn` that is a real calendar day as
+  `YYYY-MM-DD`, a `personIds` that is a non-empty array of non-empty strings,
+  and a `note` that, if present, is a string.
 
 - `tombstones`, when present, is an array of objects, each with a non-empty
   `table` and `id`.
@@ -577,9 +611,9 @@ that both can have been edited since they last met. For each record:
 - A person who stays in that way also keeps the dates, notes,
   recommendations, pinned facts, links and photo deleted at the same time.
 - A record that points at a person who has been deleted (by `personId`,
-  `fromId` or `toId`) is deleted with them. A plan is the exception: a
-  deleted person is taken out of its `personIds`, and the plan is deleted
-  only when nobody is left in it.
+  `fromId` or `toId`) is deleted with them. A plan or a reminder to arrange
+  is the exception: a deleted person is taken out of its `personIds`, and it
+  is deleted only when nobody is left in it.
 - Two people have at most one link. If each side has a link for the same two
   people under a different `id`, the one with the later `updatedAt` is kept,
   or the one whose `id` sorts first on a tie, and the other is deleted.

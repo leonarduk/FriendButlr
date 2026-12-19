@@ -71,6 +71,10 @@ Only what you type in or import:
   and who is coming. Kept and backed up like the rest of the notebook. On the
   day, the reminder shows the names and place unless the app lock is on.
   Add to calendar puts one plan in a calendar file (see Backups and export).
+- Reminders to arrange a meet-up (Remind me to arrange): who it is with, the
+  day to be reminded, and an optional note. Kept and backed up like the rest
+  of the notebook. On the day, the reminder shows the names and note unless
+  the app lock is on. They are not put in any calendar file.
 
 In a browser and in the Windows app, FriendButlr also stores the date it last
 showed you reminders, so it shows them once a day.
@@ -445,7 +449,8 @@ the notebook in practice has not been tested on a phone.
 
 Deleting a person in FriendButlr deletes their dates, notes, recommendations,
 pinned facts, tags and links to other people with them, and takes them out of
-planned meet-ups (a plan left with nobody is deleted). Deleting a tag
+planned meet-ups and reminders to arrange one (one left with nobody is
+deleted). Deleting a tag
 takes it off everyone and deletes nobody.
 
 To remove everything, use **Settings, Delete everything on this device** (type
