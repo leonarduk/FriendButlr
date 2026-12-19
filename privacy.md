@@ -7,6 +7,28 @@ permalink: /privacy/
 
 Last updated 18 December 2026. This describes FriendButlr 0.1.0.
 
+## Privacy at a glance
+
+- No account, and no FriendButlr server.
+- No analytics, advertising or crash reporting.
+- The app's own code makes no network requests.
+- Your notebook stays on your device. Something leaves it only when you
+  send it: you export a backup or a sync file, or press a button such as
+  Call or Open in maps. Your device's own backup may also include it.
+
+How to check, rather than take our word for it:
+
+- Read [the Android permissions](#permissions-on-android): every one the app declares
+  is listed, with why it is needed.
+- Open a backup file. Unless you set a backup password, it is plain JSON,
+  in [a documented format](../backup-format/).
+- Turn the network off (airplane mode) and use the Android or Windows app.
+  It keeps working, because it needs no server.
+- The source code is not public at the moment, so you cannot read it
+  yourself yet.
+
+The full policy below is the authority; each line above is explained in it.
+
 ## Summary
 
 FriendButlr keeps your notebook on the device you use it on. There is no account
