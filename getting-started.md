@@ -196,7 +196,9 @@ You can also set a backup password under Settings, Backups. Write it down: a
 protected backup cannot be opened without it, and nobody can recover it for
 you.
 
-The [backup file format](../backup-format/) page describes what is in the file.
+[Keeping your notebook safe](../backups/) goes through all of this step by
+step, including moving to a new phone and using two devices. The
+[backup file format](../backup-format/) page describes what is in the file.
 
 ## More help
 
