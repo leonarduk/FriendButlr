@@ -53,6 +53,16 @@ who comes in, and the file is read on your device and not uploaded; see the
 
 English only for now.
 
+## Will it add an account or adverts later?
+
+[What FriendButlr will and won't do](../principles/) lists the promises it
+makes, such as no account, no server and no tracking.
+
+## Is it for me?
+
+[Who FriendButlr is for](../situations/) describes a few of the situations it
+was made for.
+
 ## Is it for business contacts?
 
 FriendButlr is a personal notebook for the people in your own life. It isn't
