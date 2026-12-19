@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Privacy questions
+    url: https://leonarduk.github.io/FriendButlr/privacy/
+    about: How FriendButlr handles your data. Please read the privacy policy first; if it doesn't answer your question, ask one here using "A question".
+  - name: Questions and answers
+    url: https://leonarduk.github.io/FriendButlr/faq/
+    about: Short answers to the questions people ask most.

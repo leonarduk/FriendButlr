@@ -1,0 +1,25 @@
+name: An idea
+description: Suggest something that would make FriendButlr more useful to you.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Issues here are public: anyone on the internet can read them.** Please
+        don't include names, phone numbers, addresses, notes, photos or backup files
+        from your notebook, and don't paste a screenshot that shows them. Describe
+        the problem with made-up names instead, such as "a person called Sam".
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would you like FriendButlr to do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What it would help with
+      description: The situation where you would use it. Please use made-up names, not real ones.
+    validations:
+      required: false

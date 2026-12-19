@@ -1,6 +1,7 @@
 ---
 title: Keeping your notebook safe
 permalink: /backups/
+description: "How to back up your FriendButlr notebook, move it to a new phone, and keep the same notebook on a phone and a computer."
 ---
 
 # Keeping your notebook safe

@@ -1,5 +1,6 @@
 ---
 title: FriendButlr
+description: "A private notebook for the people in your life: gentle catch-up reminders, birthdays and notes, kept on your own device with no account."
 ---
 
 # Keep in touch with the people who matter

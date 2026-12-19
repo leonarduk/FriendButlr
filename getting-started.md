@@ -1,6 +1,7 @@
 ---
 title: Getting started
 permalink: /getting-started/
+description: "A step-by-step tour of FriendButlr with screenshots: adding people, setting how close they are, reminders, and keeping a backup."
 ---
 
 # Getting started with FriendButlr

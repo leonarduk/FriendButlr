@@ -1,3 +1,24 @@
 title: FriendButlr
 description: A private notebook for keeping in touch with the people who matter. Your data stays on your device.
 theme: jekyll-theme-primer
+lang: en-GB
+url: https://leonarduk.github.io
+baseurl: /FriendButlr
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Shown when a link to any page is shared, unless the page sets its own.
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+      image: /assets/icons/social-preview.png
+
+# tools/ holds the script that makes the icons and preview image; it is not
+# part of the site.
+exclude:
+  - tools
+  - README.md
