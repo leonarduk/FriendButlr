@@ -106,7 +106,7 @@ Tap someone to open their page. At the top:
 - **Caught up today** logs that you were in touch, in one tap. **Snooze a week**
   puts their reminder off.
 - **Call**, **Message** and **Email** hand over to your phone's own apps.
-  FriendButlr never sends or reads anything itself. Message is offered on
+  FriendButlr never sends a message or reads your messages itself. Message is offered on
   phones and tablets.
 - If you have set their time zone, the time where they are is shown, here
   "5:00 where they are" for a friend in Toronto.
