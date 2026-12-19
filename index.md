@@ -56,6 +56,8 @@ and which permissions the app asks for.
 - [Get the app](get/): which devices FriendButlr runs on, and what is
   available now
 - [Getting started](getting-started/): an illustrated tour of the app
+- [Who FriendButlr is for](situations/): a few of the situations it helps with
+- [What FriendButlr will and won't do](principles/)
 - [Keeping your notebook safe](backups/): backups, and moving to another
   device
 - [Questions and answers](faq/)
