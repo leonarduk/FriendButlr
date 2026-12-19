@@ -33,8 +33,8 @@ FriendButlr makes about that. Each one is true of the app today.
   How close someone is to you is a label you choose, not a score, and what you
   say to people is up to you.
 - **Read your email or messages to log contact automatically.** Call, Message
-  and Email hand over to your phone's own apps; FriendButlr never sends or
-  reads anything itself. You log contact yourself, in one tap.
+  and Email hand over to your phone's own apps; FriendButlr never sends a
+  message or reads your messages itself. You log contact yourself, in one tap.
 
 The [privacy policy](../privacy/) says exactly what the app stores and which
 permissions it asks for.
