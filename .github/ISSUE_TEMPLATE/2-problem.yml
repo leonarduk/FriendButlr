@@ -1,0 +1,58 @@
+name: A problem with the app
+description: Something doesn't work, or doesn't work the way you expected.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Issues here are public: anyone on the internet can read them.** Please
+        don't include names, phone numbers, addresses, notes, photos or backup files
+        from your notebook, and don't paste a screenshot that shows them. Describe
+        the problem with made-up names instead, such as "a person called Sam".
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Device
+      options:
+        - Android phone or tablet
+        - Windows
+        - Linux
+        - Web browser
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: FriendButlr version
+      description: Shown in Settings, under About, for example "FriendButlr 0.1.0".
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device model and system version, if you know them
+      description: For example "Pixel 7, Android 15" or "Windows 11" or "Firefox on Ubuntu 24.04".
+    validations:
+      required: false
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you did, step by step, and what you saw. Please use made-up names, not real ones.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected to happen
+    validations:
+      required: false
+  - type: checkboxes
+    id: no-personal-data
+    attributes:
+      label: Before you send it
+      options:
+        - label: I have not included names, phone numbers, notes, photos or backup files from my notebook.
+          required: true

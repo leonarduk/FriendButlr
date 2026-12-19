@@ -1,6 +1,7 @@
 ---
 title: Get the app
 permalink: /get/
+description: "Where each version of FriendButlr stands: Android, Windows, Linux, web browsers, iPhone and iPad. None is available to download yet."
 ---
 
 # Get FriendButlr
