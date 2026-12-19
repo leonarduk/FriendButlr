@@ -23,7 +23,7 @@ own backup includes it; the [privacy policy](../privacy/) has the details.
 ## Is it on iPhone?
 
 Not yet. FriendButlr is built for Android, Windows, Linux and web browsers;
-see [Get FriendButlr](../get/) for what you can install today.
+see [Get FriendButlr](../get/) for where each version stands.
 
 ## Can I use it on my phone and my computer?
 

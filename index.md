@@ -43,9 +43,10 @@ their page.
 ## Private by design
 
 Everything you write is kept on your device. FriendButlr has no sign-in and no
-server, and none of its code sends your notebook anywhere: it leaves the
-device only when you export a backup and put it somewhere yourself, or when
-your device's own backup includes it. The people who make FriendButlr cannot
+server, and none of its code sends your notebook anywhere. Something leaves
+the device only when you send it: you export a backup or a sync file, or press
+a button such as Call or Open in maps. Your device's own backup may also
+include it. The people who make FriendButlr cannot
 see your notebook. The [privacy policy](privacy/) says exactly what is stored
 and which permissions the app asks for.
 
