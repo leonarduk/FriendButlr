@@ -18,5 +18,5 @@ and no analytics, advertising or tracking.
 ## Contact
 
 Questions about FriendButlr or this policy: open an issue at
-[github.com/leonarduk/FriendButlrApp/issues](https://github.com/leonarduk/FriendButlrApp/issues).
+[github.com/leonarduk/FriendButlr/issues](https://github.com/leonarduk/FriendButlr/issues).
 Issues are public, so please do not include personal details.

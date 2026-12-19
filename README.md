@@ -1,9 +1,9 @@
-# FriendButlrApp
+# FriendButlr
 
 Public website for FriendButlr, served with GitHub Pages:
-<https://leonarduk.github.io/FriendButlrApp/>
+<https://leonarduk.github.io/FriendButlr/>
 
-- `privacy.md` is published from `docs/privacy-policy.md` in the app's (private)
+- `privacy.md` is published from `docs/privacy-policy.md` in FriendButlr-DEV, the app's (private)
   source repository, with links adjusted for this site.
 - `backup-format.md` is published from `docs/backup-format.md` there.
 

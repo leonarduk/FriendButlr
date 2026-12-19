@@ -473,7 +473,7 @@ changes are listed in the app's release notes.
 ## Contact
 
 Questions about this policy or your data: open an issue at
-[github.com/leonarduk/FriendButlrApp/issues](https://github.com/leonarduk/FriendButlrApp/issues).
+[github.com/leonarduk/FriendButlr/issues](https://github.com/leonarduk/FriendButlr/issues).
 Issues are public, so please do not include personal details. FriendButlr
 holds no data about you to look up, correct or delete: everything is on your
 own device, under your control.
