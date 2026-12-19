@@ -1,0 +1,25 @@
+name: A question
+description: Ask how something works, or anything the site and privacy policy don't answer.
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Issues here are public: anyone on the internet can read them.** Please
+        don't include names, phone numbers, addresses, notes, photos or backup files
+        from your notebook, and don't paste a screenshot that shows them. Describe
+        the problem with made-up names instead, such as "a person called Sam".
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: Please check the [questions and answers](https://leonarduk.github.io/FriendButlr/faq/) first.
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Device, if it matters
+      description: For example Android phone, Windows, Linux or web browser.
+    validations:
+      required: false

@@ -1,6 +1,7 @@
 ---
 title: Privacy policy
 permalink: /privacy/
+description: "FriendButlr's privacy policy: no account, no FriendButlr server, no analytics or advertising. Your notebook stays on your device."
 ---
 
 # FriendButlr privacy policy

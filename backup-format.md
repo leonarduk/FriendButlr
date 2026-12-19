@@ -1,6 +1,7 @@
 ---
 title: Backup file format
 permalink: /backup-format/
+description: "The FriendButlr backup file format: one JSON file holding the whole notebook, described so it can be read without the app."
 ---
 
 # FriendButlr backup file format

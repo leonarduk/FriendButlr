@@ -1,6 +1,7 @@
 ---
 title: Questions and answers
 permalink: /faq/
+description: "Short answers to common questions about FriendButlr: accounts, where your data is kept, backups and devices."
 ---
 
 # Questions and answers

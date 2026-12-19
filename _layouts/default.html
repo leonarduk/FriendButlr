@@ -6,16 +6,34 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
 {% seo %}
+    <link rel="icon" href="{{ "/assets/icons/favicon.svg" | relative_url }}" type="image/svg+xml">
+    <link rel="icon" href="{{ "/assets/icons/favicon-32.png" | relative_url }}" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="{{ "/assets/icons/apple-touch-icon.png" | relative_url }}">
     <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
+    <style>
+      /* Hidden until it has keyboard focus, then shown at the top left. */
+      .skip-link { position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+      .skip-link:focus { position: static; width: auto; height: auto; display: inline-block; margin: 8px 16px; padding: 8px 12px; background: #fff; color: #0349b4; border: 2px solid #0349b4; border-radius: 6px; font-weight: 600; }
+      .site-title { font-size: 1.5em; font-weight: 600; margin: 0 0 16px; }
+      .markdown-body img { max-width: 100%; height: auto; }
+      .markdown-body a { text-decoration: underline; }
+      /* Wrap long code lines instead of scrolling sideways on narrow screens. */
+      .markdown-body pre, .markdown-body pre > code { white-space: pre-wrap; overflow-wrap: anywhere; }
+    </style>
     {% include head-custom.html %}
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <div class="container-lg px-3 my-5 markdown-body">
       {% if site.title and site.title != page.title %}
-      <h1><a href="{{ "/" | absolute_url }}">{{ site.title }}</a></h1>
+      <header>
+        <p class="site-title"><a href="{{ "/" | relative_url }}">{{ site.title }}</a></p>
+      </header>
       {% endif %}
 
+      <main id="content" tabindex="-1">
       {{ content }}
+      </main>
     </div>
     {%- comment -%}
     The theme's own layout also loads anchor-js from cdnjs. This copy leaves it
