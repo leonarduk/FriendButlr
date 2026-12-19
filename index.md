@@ -11,6 +11,7 @@ about last time.
 Everything stays on your device. There is no account, no FriendButlr server,
 and no analytics, advertising or tracking.
 
+- [Getting started](getting-started/): an illustrated tour of the app
 - [Privacy policy](privacy/)
 - [Backup file format](backup-format/): how to read your exported data without the app
 - [Contact](#contact)
