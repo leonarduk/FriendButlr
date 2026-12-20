@@ -71,8 +71,10 @@ Only what you type in or import:
   and who is coming. Kept and backed up like the rest of the notebook. On the
   day, the reminder shows the names and place unless the app lock is on.
   Add to calendar puts one plan in a calendar file (see Backups and export).
-- Reminders to arrange a meet-up (Remind me to arrange): who it is with, the
-  day to be reminded, and an optional note. Kept and backed up like the rest
+- Reminders to arrange a meet-up (Remind me to arrange) and general reminders
+  about someone (Remind me, such as Wish her merry Christmas): who it is
+  about, the day to be reminded, and a note (optional on a reminder to
+  arrange; on a general one, what to do). Kept and backed up like the rest
   of the notebook. On the day, the reminder shows the names and note unless
   the app lock is on. Add to calendar in Upcoming puts one in a calendar file
   (see Backups and export); the Dates export does not include them.
@@ -377,7 +379,9 @@ Add to calendar writes a calendar file (`.ics`) for one thing:
   calendar file);
 - a catch-up, from Upcoming: the person's name and the day it is due;
 - a reminder to arrange a meet-up, from Upcoming: the names of the people in
-  it, its day and its note.
+  it, its day and its note;
+- a general reminder, from Upcoming: its note (what to do), the names of the
+  people it is about and its day.
 
 No phone number, email, address or other detail goes in. Each file also
 carries a reminder at your reminder time on the day. It is made only when you

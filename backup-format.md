@@ -489,10 +489,12 @@ Deleting a person takes them out of every plan, and deletes a plan left with
 nobody. A plan the user said did not happen is deleted. Merging two people
 under Find duplicates puts the person kept in the other person's plans.
 
-## Reminders to arrange a meet-up
+## Reminders to arrange a meet-up, and general reminders
 
 A reminder, from Remind me to arrange, to get in touch with one or more people
-on a day to fix a meet-up whose date is not known yet:
+on a day to fix a meet-up whose date is not known yet, or, with `purpose`
+`"general"`, a one-off reminder from Remind me to do something about them on a
+day (Wish her merry Christmas):
 
 ```
 {
@@ -507,10 +509,17 @@ on a day to fix a meet-up whose date is not known yet:
 
 - `personIds`: the `id` of each person in it, at least one.
 - `remindOn`: the day of the reminder, as `YYYY-MM-DD`. Snooze a week moves it.
-- `note`: optional text.
+- `note`: optional text on a reminder to arrange; on a general one, what to do
+  (required, and what it is titled with).
+- `purpose`: `"general"` for a general reminder. Missing means a reminder to
+  arrange, as in files written before general reminders existed; the app
+  writes it only for a general one. Any other text is kept and read as a
+  reminder to arrange, so a version that does not know general reminders
+  shows one as a reminder to arrange (with its note) rather than losing it.
 - `createdAt`: when it was added, as an ISO 8601 time in UTC.
 
-Done, and Plan the meet-up (which saves a plan in its place), delete it.
+A reminder to arrange holds its people's catch-up reminders until the day
+after it; a general reminder does not. Done, and Plan the meet-up (which saves a plan in its place), delete it.
 Deleting a person takes them out of every one, and deletes one left with
 nobody; merging two people under Find duplicates puts the person kept in the
 other person's.
@@ -583,7 +592,8 @@ fails is rejected whole.
 - `arrangeReminders`, when present, is an array of objects, each with a
   non-empty `id` and `createdAt`, a `remindOn` that is a real calendar day as
   `YYYY-MM-DD`, a `personIds` that is a non-empty array of non-empty strings,
-  and a `note` that, if present, is a string.
+  a `note` that, if present, is a string, and a `purpose` that, if present, is
+  a string; when it is `"general"`, `note` must be there and not blank.
 
 - `tombstones`, when present, is an array of objects, each with a non-empty
   `table` and `id`.
