@@ -81,7 +81,8 @@ Only what you type in or import:
 
 In a browser and in the Windows app, FriendButlr also stores the date it last
 showed you reminders, so it shows them once a day.
-It also remembers how you last sorted the People list, on that device only.
+It also remembers how you last sorted the People list, and whether you left its
+Filters panel open, on that device only.
 On every device it stores the day the app was last opened (and the one before
 that), on that device only, so that after time away Upcoming starts with a few
 people rather than everyone; this is not in backups and does not sync.
@@ -477,7 +478,8 @@ on this device:
 - both of FriendButlr's databases (the notebook, and the backup state with any
   backup password key), deleted rather than emptied;
 - every setting FriendButlr keeps in the app's local storage, including the
-  app lock and PIN, reminder and widget settings, sort order, language and text size;
+  app lock and PIN, reminder and widget settings, sort order, whether the People
+  filters are open, language and text size;
 - reminders scheduled on Android, and reminders already showing;
 - the Android widget's stored rows, so it shows "open the app";
 - the automatic backup folder and sync folder it remembers: on Android the
