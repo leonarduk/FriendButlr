@@ -110,6 +110,8 @@ yes or no.
   the site FriendButlr is served from.
 - **Android app**: in the app's private storage on the phone.
 - **Windows app**: in your Windows user profile, under `%APPDATA%\FriendButlr`.
+  The copy from the Microsoft Store keeps it in the folder Windows gives that
+  app in your user profile instead; Settings, Where your data is, shows where.
 
 FriendButlr does not encrypt this data itself. It is protected by whatever
 protects the device: its screen lock, its disk encryption and your user
@@ -125,6 +127,13 @@ There are none. FriendButlr has no sign-in, no server that receives data, and no
 analytics, advertising, crash reporting or tracking code. The people who make
 FriendButlr cannot see your notebook and could not hand it to anyone.
 
+If you install FriendButlr from the Microsoft Store, Microsoft handles the
+download and updates under its own privacy statement, and tells the publisher
+how many people installed it. Windows may also send Microsoft a report when an
+app crashes, depending on your Windows diagnostic data settings, and Microsoft
+can share those reports with the app's publisher. FriendButlr adds nothing to
+them.
+
 ## Network connections
 
 FriendButlr's own code makes no network requests. The software it runs inside
@@ -138,9 +147,10 @@ makes some:
 - **Android app**: the app's files are inside the app, so nothing is
   downloaded when it runs.
 - **Windows app**: the app's files are inside the app, and it does not update
-  itself. It is built on Electron, which includes the Chromium browser
-  engine. Chromium's spell checker can download a dictionary file for your
-  language from Google's servers. That request does not contain what you
+  itself (the copy from the Microsoft Store is updated by the Store). It is
+  built on Electron, which includes the Chromium browser engine. Chromium's
+  spell checker can download a dictionary file for your language from
+  Google's servers. That request does not contain what you
   type. This has not been measured on a Windows PC.
 
 The Call, Message and Email buttons pass that one phone number or email
@@ -216,9 +226,10 @@ The Windows app can start when you sign in to Windows and wait by the clock
 with no window, so reminders arrive without opening it. This is off unless
 you turn it on in Settings. Turning it on adds FriendButlr to your own Windows
 startup apps (an entry named FriendButlr, visible in Windows Settings, Apps,
-Startup); turning it off, or uninstalling, removes it. While it waits FriendButlr
-does what it does when open and nothing more: it reads your notebook on the
-PC to work out the day's reminders, and makes no network requests.
+Startup); turning it off, or uninstalling, removes it. The copy from the
+Microsoft Store does not offer it. While it waits FriendButlr does what it
+does when open and nothing more: it reads your notebook on the PC to work out
+the day's reminders, and makes no network requests.
 
 ## Home-screen widget (Android)
 
@@ -520,6 +531,9 @@ Then the app starts again as if just installed. It cannot delete:
 Uninstalling also removes FriendButlr's data on Android, and clearing the site's
 data does in a browser. Uninstalling the Windows app keeps your data so that
 an upgrade does not lose it; the `%APPDATA%\FriendButlr` folder holds it.
+Uninstalling the copy from the Microsoft Store deletes its data, because
+Windows removes a Store app's folder with it: export a backup first if you
+want to keep the notebook.
 
 ## If development stops
 

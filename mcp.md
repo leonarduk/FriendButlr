@@ -55,11 +55,12 @@ restart the computer and try again.
 
 ## Step 2: Download the server
 
-Each FriendButlr release has the server attached as a single file named
-`FriendButlr-<version>-mcp.mjs`, such as `FriendButlr-1.4.0-mcp.mjs`. Download
-it from the release's files on the
-[FriendButlr releases page](https://github.com/leonarduk/FriendButlr/releases).
-It is the whole server, with everything it needs inside.
+The server is a single file named `FriendButlr-<version>-mcp.mjs`, such as
+`FriendButlr-1.4.0-mcp.mjs`. The latest release on the
+[FriendButlr releases page](https://github.com/leonarduk/FriendButlr/releases)
+carries it; download it from that release's files. It is free, and the whole
+server, with everything it needs inside. It does nothing on its own: it reads
+the sync folder of the FriendButlr app, which you get from the app stores.
 
 Save it somewhere it can stay, under any name. This guide uses:
 
@@ -67,8 +68,8 @@ Save it somewhere it can stay, under any name. This guide uses:
 - macOS: `/Users/you/Tools/friendbutlr-mcp.mjs`
 - Linux: `/home/you/tools/friendbutlr-mcp.mjs`
 
-The release also has `SHA256SUMS.txt`, if you'd like to check the file wasn't
-changed on the way.
+Next to it is `FriendButlr-<version>-mcp.mjs.sha256`, if you'd like to check
+the file wasn't changed on the way.
 
 When a new release comes out, download the new file and save it over the old
 one; nothing else changes.
