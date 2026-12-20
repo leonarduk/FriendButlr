@@ -17,6 +17,8 @@ FriendButlr server, and no analytics, advertising or tracking.
 **[Get the app](get/)** · [Getting started](getting-started/) ·
 [Privacy](privacy/)
 
+{% include latest-release.md %}
+
 ## Gentle catch-up reminders
 
 Say how close you are to each person and how often you would like to catch
@@ -61,6 +63,7 @@ and which permissions the app asks for.
 - [Keeping your notebook safe](backups/): backups, and moving to another
   device
 - [Questions and answers](faq/)
+- [What's new](releases/): what changed in each version
 - [Privacy policy](privacy/)
 - [Backup file format](backup-format/): how to read your exported data
   without the app
