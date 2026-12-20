@@ -6,7 +6,7 @@ description: "FriendButlr's privacy policy: no account, no FriendButlr server, n
 
 # FriendButlr privacy policy
 
-Last updated 18 December 2026. This describes FriendButlr 0.1.0.
+Last updated 20 December 2026. This describes FriendButlr 0.1.0.
 
 ## Privacy at a glance
 
@@ -74,7 +74,8 @@ Only what you type in or import:
 - Reminders to arrange a meet-up (Remind me to arrange): who it is with, the
   day to be reminded, and an optional note. Kept and backed up like the rest
   of the notebook. On the day, the reminder shows the names and note unless
-  the app lock is on. They are not put in any calendar file.
+  the app lock is on. Add to calendar in Upcoming puts one in a calendar file
+  (see Backups and export); the Dates export does not include them.
 
 In a browser and in the Windows app, FriendButlr also stores the date it last
 showed you reminders, so it shows them once a day.
@@ -367,12 +368,24 @@ Export to other apps (Settings) writes contact and calendar files the same
 way. The Dates calendar file also holds each meet-up you have planned that is
 still to come: who is coming, the place and the note.
 
-Add to calendar, on a planned meet-up, writes a calendar file (`.ics`) for that
-one plan: the names of the people in it, the date and time, the place and the
-note. It is made only when you tap Add to calendar, never on its own. It then
-goes through your device's share sheet or is saved as a download, so it reaches
-whichever app or calendar you choose, which keeps it under its own terms. The
-file name holds only the date, not any name.
+Add to calendar writes a calendar file (`.ics`) for one thing:
+
+- a planned meet-up: the names of the people in it, the date and time, the
+  place and the note;
+- a birthday or other date, from Upcoming: the person's name, what the date
+  is and its day, repeating every year (the same as that date in the Dates
+  calendar file);
+- a catch-up, from Upcoming: the person's name and the day it is due;
+- a reminder to arrange a meet-up, from Upcoming: the names of the people in
+  it, its day and its note.
+
+No phone number, email, address or other detail goes in. Each file also
+carries a reminder at your reminder time on the day. It is made only when you
+tap Add to calendar, never on its own. It then goes through your device's
+share sheet or is saved as a download, so it leaves FriendButlr only when you
+share or open it, and then reaches whichever app or calendar you choose, which
+keeps it under its own terms. The file name holds only what kind of thing it
+is and the date, not any name.
 
 Import backup reads a file on the device and merges it into the notebook.
 Restore from backup does the same and also brings back what you have deleted
