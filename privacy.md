@@ -8,7 +8,7 @@ description: "FriendButlr's privacy policy: no account, no FriendButlr server, n
 
 # FriendButlr privacy policy
 
-Last updated 20 December 2026. This describes FriendButlr 0.1.0.
+Last updated 20 December 2026. This describes FriendButlr 0.1.1.
 
 ## Privacy at a glance
 
@@ -70,7 +70,9 @@ Only what you type in or import:
   such as no email for a person who does not use it. Kept and backed up like
   the rest of the notebook.
 - Meet-ups you plan: the date, and if you add them a time, place and note,
-  and who is coming. Kept and backed up like the rest of the notebook. On the
+  and who is coming, with, if you keep a guest list, whether you have asked
+  each person and how they replied (typed in by you: nothing is sent to them).
+  Kept and backed up like the rest of the notebook. On the
   day, the reminder shows the names and place unless the app lock is on.
   Add to calendar puts one plan in a calendar file (see Backups and export).
 - Reminders to arrange a meet-up (Remind me to arrange) and general reminders

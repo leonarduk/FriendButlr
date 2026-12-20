@@ -12,7 +12,7 @@ description: "FriendButlr's privacy policy: no account, no FriendButlr server, n
 > Esta é uma tradução. A versão em inglês é a que vale; esta tradução pode
 > estar desatualizada em relação a ela.
 
-Última atualização em 20 de dezembro de 2026. Este texto descreve o FriendButlr 0.1.0.
+Última atualização em 20 de dezembro de 2026. Este texto descreve o FriendButlr 0.1.1.
 
 ## Privacidade em resumo
 
@@ -76,7 +76,9 @@ Só o que você digita ou importa:
   como nenhum e-mail para uma pessoa que não usa. Guardado e incluído no backup
   como o resto do caderno.
 - Encontros que você marca: a data e, se você adicionar, um horário, local e
-  nota, e quem vai. Guardados e incluídos no backup como o resto do caderno. No
+  nota, e quem vai, com, se você mantiver uma lista de convidados, se você
+  convidou cada pessoa e o que ela respondeu (anotado por você: nada é enviado
+  a elas). Guardados e incluídos no backup como o resto do caderno. No
   dia, o lembrete mostra os nomes e o local, a menos que o bloqueio do app
   esteja ativado. Adicionar à agenda coloca um encontro em um arquivo de
   agenda (veja "Backups e exportação").

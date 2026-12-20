@@ -540,6 +540,7 @@ Un rendez-vous que l’utilisateur prévoit avec une ou plusieurs personnes :
   "personIds": ["0b9f6c1e-4f5e-4c58-9d0e-2f1f5d1c7a11"],
   "place": "The Crown",
   "note": "Bring the book back",
+  "invites": { "0b9f6c1e-4f5e-4c58-9d0e-2f1f5d1c7a11": "coming" },
   "createdAt": "2026-12-19T10:00:00.000Z",
   "loggedAt": "2027-01-16T08:00:00.000Z",
   "updatedAt": "2027-01-16T08:00:00.000Z"
@@ -551,6 +552,17 @@ Un rendez-vous que l’utilisateur prévoit avec une ou plusieurs personnes :
 - `personIds` : l’`id` de chaque personne concernée par le rendez-vous, au
   moins une.
 - `place`, `note` : texte facultatif.
+- `invites` : facultatif, la liste d’invités, tenue à la main : le statut de
+  chaque personne sous son `id`, parmi `"invited"` (invitation envoyée, pas
+  encore de réponse), `"coming"` (vient), `"maybe"` (peut-être) ou
+  `"declined"` (ne peut pas). Une personne sans entrée n’a pas encore été
+  invitée. Seules les personnes de `personIds` y figurent. Un rendez-vous qui
+  n’en a pas, ou où personne n’a de statut, est un rendez-vous simple. Un
+  statut que cette version ne connaît pas (d’une version plus récente) est
+  gardé et lu comme aucun. Les versions d’avant les listes d’invités ignorent
+  ce champ. Avec une liste d’invités, Noter note l’entrée `"met"` seulement
+  pour les personnes en `"coming"`, et pour celles en `"maybe"` si
+  l’utilisateur indique qu’elles sont venues aussi.
 - `createdAt` : le moment où il a été ajouté, sous forme d’heure ISO 8601 en
   UTC.
 - `loggedAt` : facultatif. Défini quand l’utilisateur a indiqué que le
@@ -562,7 +574,9 @@ Supprimer une personne la retire de chaque rendez-vous prévu, et supprime un
 rendez-vous qui ne compte plus personne. Un rendez-vous dont l’utilisateur a
 dit qu’il n’a pas eu lieu est supprimé. Fusionner deux personnes avec Trouver
 les doublons place la personne gardée dans les rendez-vous de l’autre
-personne.
+personne. Une personne supprimée sort aussi de `invites` ; en fusionnant, la
+personne gardée prend le statut de l’autre si elle n’en a pas dans ce
+rendez-vous.
 
 ## Rappels pour organiser un rendez-vous, et rappels généraux
 
@@ -681,7 +695,8 @@ fichier qui échoue est rejeté en entier.
   format `YYYY-MM-DD`, un `personIds` qui est un tableau non vide de chaînes
   non vides, un `time` qui, s’il est présent, est au format `HH:MM`, un
   `place` et une `note` qui, s’ils sont présents, sont des chaînes, et un
-  `loggedAt` non vide s’il est présent.
+  `loggedAt` non vide s’il est présent, et un `invites` qui, s’il est
+  présent, est un objet dont les valeurs sont des chaînes.
 - `arrangeReminders`, s’il est présent, est un tableau d’objets, chacun avec
   un `id` et un `createdAt` non vides, un `remindOn` qui est un vrai jour du
   calendrier au format `YYYY-MM-DD`, un `personIds` qui est un tableau non
