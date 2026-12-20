@@ -239,6 +239,13 @@ existed, counts as older than any record that has one.
   `"caughtup"` is contact logged with the one-tap "Caught up today" button.
   Every kind except `"note"` counts as contact for catch-up reminders.
 - `text`: text. May be empty.
+- `withIds`: optional array of person ids: the other people who were there,
+  when the entry was logged for several people at once (With others, or
+  Log it on a planned meet-up). Each of them has their own note with its own
+  `id`; this only lets the app show "With Anna and Ben". Deleting a person
+  takes them out of it, but it may still name someone deleted on another
+  device before a sync, who is then left out of what is shown. Left out when
+  the entry was logged for one person.
 
 ## Recommendations
 
@@ -560,7 +567,8 @@ fails is rejected whole.
 - Every date has a non-empty `id`, `personId` and `label`, and whole-number
   `month` and `day`.
 - Every note has a non-empty `id` and `personId`, a known `kind`, a `text`
-  that is a string, and a `date` that is a real calendar day as
+  that is a string, a `withIds` that, if present, is an array of non-empty
+  strings, and a `date` that is a real calendar day as
   `YYYY-MM-DD`. A full ISO 8601 time is accepted and read as the day it
   starts with (`2024-05-01T09:00:00Z` is `2024-05-01`); anything else, such
   as an empty string or 30 February, fails the file.
