@@ -481,6 +481,7 @@ A meet-up the user plans to have with one or more people:
   "personIds": ["0b9f6c1e-4f5e-4c58-9d0e-2f1f5d1c7a11"],
   "place": "The Crown",
   "note": "Bring the book back",
+  "invites": { "0b9f6c1e-4f5e-4c58-9d0e-2f1f5d1c7a11": "coming" },
   "createdAt": "2026-12-19T10:00:00.000Z",
   "loggedAt": "2027-01-16T08:00:00.000Z",
   "updatedAt": "2027-01-16T08:00:00.000Z"
@@ -491,14 +492,25 @@ A meet-up the user plans to have with one or more people:
 - `time`: optional, the local time as `HH:MM`.
 - `personIds`: the `id` of each person in the plan, at least one.
 - `place`, `note`: optional text.
+- `invites`: optional, the guest list, recorded by hand: each person's
+  status by their `id`, one of `"invited"` (asked, no reply yet),
+  `"coming"`, `"maybe"` or `"declined"` (can't come). Someone with no entry
+  has not been asked yet. Only people in `personIds` appear. A plan without
+  it, or where nobody has a status, is a plain plan. A status this version
+  does not know, from a later one, is kept and read as none. Versions from
+  before guest lists ignore the field.
 - `createdAt`: when it was added, as an ISO 8601 time in UTC.
 - `loggedAt`: optional. Set when the user said it happened, which logged a
-  Met up note (kind `"met"`) on `date` for each person. A plan without it is
+  Met up note (kind `"met"`) on `date` for each person who came: everyone on
+  a plain plan, and with a guest list those marked `"coming"`, plus those
+  marked `"maybe"` if the user said they came too. A plan without it is
   still to come, or not yet asked about.
 
-Deleting a person takes them out of every plan, and deletes a plan left with
-nobody. A plan the user said did not happen is deleted. Merging two people
-under Find duplicates puts the person kept in the other person's plans.
+Deleting a person takes them out of every plan, and their entry out of its
+`invites`, and deletes a plan left with nobody. A plan the user said did not
+happen is deleted. Merging two people under Find duplicates puts the person
+kept in the other person's plans, with the other person's status if the
+person kept has none there.
 
 ## Reminders to arrange a meet-up, and general reminders
 
@@ -600,7 +612,8 @@ fails is rejected whole.
   and `createdAt`, a `date` that is a real calendar day as `YYYY-MM-DD`, a
   `personIds` that is a non-empty array of non-empty strings, a `time` that,
   if present, is `HH:MM`, a `place` and `note` that, if present, are strings,
-  and a non-empty `loggedAt` if present.
+  a non-empty `loggedAt` if present, and an `invites` that, if present, is
+  an object whose values are strings.
 - `arrangeReminders`, when present, is an array of objects, each with a
   non-empty `id` and `createdAt`, a `remindOn` that is a real calendar day as
   `YYYY-MM-DD`, a `personIds` that is a non-empty array of non-empty strings,

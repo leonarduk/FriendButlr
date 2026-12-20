@@ -11,7 +11,7 @@ description: "Die Datenschutzerklärung von FriendButlr: kein Konto, kein Friend
 
 *Dies ist eine Übersetzung. Maßgeblich ist die englische Fassung; diese Übersetzung kann hinter ihr zurückliegen.*
 
-Zuletzt aktualisiert am 20. Dezember 2026. Sie beschreibt FriendButlr 0.1.0.
+Zuletzt aktualisiert am 20. Dezember 2026. Sie beschreibt FriendButlr 0.1.1.
 
 ## Datenschutz auf einen Blick
 
@@ -75,7 +75,9 @@ Nur das, was du eintippst oder importierst:
   etwa keine E-Mail für eine Person, die keine nutzt. Wird wie das restliche
   Notizbuch aufbewahrt und gesichert.
 - Treffen, die du planst: das Datum und, wenn du sie hinzufügst, Uhrzeit, Ort und Notiz
-  sowie wer dabei ist. Wird wie das restliche Notizbuch aufbewahrt und gesichert. Am
+  sowie wer dabei ist, und wenn du eine Gästeliste führst, ob du jede Person gefragt hast und
+  was sie geantwortet hat (von dir eingetragen: an sie wird nichts geschickt). Wird wie das
+  restliche Notizbuch aufbewahrt und gesichert. Am
   Tag selbst zeigt die Erinnerung die Namen und den Ort, außer die App-Sperre ist an.
   Zum Kalender hinzufügen legt einen Plan in einer Kalenderdatei ab (siehe Sicherungen und Export).
 - Erinnerungen, ein Treffen zu verabreden („Ans Verabreden erinnern“), und allgemeine

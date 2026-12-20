@@ -543,6 +543,7 @@ Ein Treffen, das du mit einer oder mehreren Personen vorhast:
   "personIds": ["0b9f6c1e-4f5e-4c58-9d0e-2f1f5d1c7a11"],
   "place": "The Crown",
   "note": "Bring the book back",
+  "invites": { "0b9f6c1e-4f5e-4c58-9d0e-2f1f5d1c7a11": "coming" },
   "createdAt": "2026-12-19T10:00:00.000Z",
   "loggedAt": "2027-01-16T08:00:00.000Z",
   "updatedAt": "2027-01-16T08:00:00.000Z"
@@ -553,6 +554,16 @@ Ein Treffen, das du mit einer oder mehreren Personen vorhast:
 - `time`: optional, die Ortszeit als `HH:MM`.
 - `personIds`: die `id` jeder Person in der Planung, mindestens eine.
 - `place`, `note`: optionaler Text.
+- `invites`: optional, die Gästeliste, von Hand geführt: der Stand jeder
+  Person unter ihrer `id`, einer von `"invited"` (eingeladen, noch keine
+  Antwort), `"coming"` (kommt), `"maybe"` (vielleicht) oder `"declined"`
+  (kann nicht). Wer keinen Eintrag hat, wurde noch nicht gefragt. Es stehen
+  nur Personen aus `personIds` darin. Ein geplantes Treffen ohne dieses Feld,
+  oder in dem niemand einen Stand hat, ist ein einfaches Treffen. Einen Stand,
+  den diese Version nicht kennt (aus einer späteren), behält sie und liest ihn
+  als keinen. Versionen von vor den Gästelisten übergehen das Feld. Mit
+  Gästeliste trägt „Notieren“ die Notiz `"met"` nur für die mit `"coming"`
+  ein, und für die mit `"maybe"`, wenn du sagst, dass sie auch da waren.
 - `createdAt`: wann es hinzugefügt wurde, als ISO-8601-Zeit in UTC.
 - `loggedAt`: optional. Wird gesetzt, wenn du gesagt hast, dass es
   stattgefunden hat, wodurch für jede Person eine Notiz „Getroffen“ (Art
@@ -564,7 +575,9 @@ herausgenommen, und ein Treffen, in dem niemand mehr übrig ist, wird gelöscht.
 Ein geplantes Treffen, von dem du gesagt hast, dass es nicht stattgefunden
 hat, wird gelöscht. Werden zwei Personen unter „Doppelte finden“
 zusammengelegt, kommt die behaltene Person in die geplanten Treffen der
-anderen Person.
+anderen Person. Eine gelöschte Person verschwindet auch aus `invites`; beim
+Zusammenlegen übernimmt die behaltene Person den Stand der anderen, wenn sie
+dort selbst keinen hat.
 
 ## Erinnerungen, ein Treffen zu vereinbaren, und allgemeine Erinnerungen
 
@@ -686,7 +699,9 @@ Datei, die eine Prüfung nicht besteht, wird als Ganzes abgelehnt.
   Kalendertag als `YYYY-MM-DD` ist, einem `personIds`, das ein nicht leeres
   Array nicht leerer Zeichenketten ist, einer `time`, die, falls vorhanden,
   `HH:MM` ist, einem `place` und einer `note`, die, falls vorhanden,
-  Zeichenketten sind, und einem nicht leeren `loggedAt`, falls vorhanden.
+  Zeichenketten sind, einem nicht leeren `loggedAt`, falls vorhanden, und
+  einem `invites`, das, falls vorhanden, ein Objekt mit Zeichenketten als
+  Werten ist.
 - `arrangeReminders` ist, wenn vorhanden, ein Array von Objekten, jeweils mit
   einer nicht leeren `id` und einem nicht leeren `createdAt`, einem
   `remindOn`, das ein echter Kalendertag als `YYYY-MM-DD` ist, einem

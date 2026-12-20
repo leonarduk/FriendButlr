@@ -510,6 +510,7 @@ Um encontro que o usuário pretende ter com uma ou mais pessoas:
   "personIds": ["0b9f6c1e-4f5e-4c58-9d0e-2f1f5d1c7a11"],
   "place": "The Crown",
   "note": "Bring the book back",
+  "invites": { "0b9f6c1e-4f5e-4c58-9d0e-2f1f5d1c7a11": "coming" },
   "createdAt": "2026-12-19T10:00:00.000Z",
   "loggedAt": "2027-01-16T08:00:00.000Z",
   "updatedAt": "2027-01-16T08:00:00.000Z"
@@ -520,6 +521,16 @@ Um encontro que o usuário pretende ter com uma ou mais pessoas:
 - `time`: opcional, a hora local como `HH:MM`.
 - `personIds`: o `id` de cada pessoa do encontro, pelo menos uma.
 - `place`, `note`: texto opcional.
+- `invites`: opcional, a lista de convidados, mantida à mão: o status de
+  cada pessoa sob o seu `id`, um de `"invited"` (convite enviado, ainda sem
+  resposta), `"coming"` (vem), `"maybe"` (talvez) ou `"declined"` (não
+  pode). Quem não tem entrada ainda está a convidar. Só aparecem pessoas de
+  `personIds`. Um encontro sem ele, ou em que ninguém tem status, é um
+  encontro simples. Um status que esta versão não conhece (de uma posterior)
+  é mantido e lido como nenhum. Versões de antes das listas de convidados
+  ignoram o campo. Com lista de convidados, Registrar registra a nota `"met"`
+  só para quem está com `"coming"`, e para quem está com `"maybe"` se o
+  usuário disser que também foi.
 - `createdAt`: quando foi adicionado, como um horário ISO 8601 em UTC.
 - `loggedAt`: opcional. Definido quando o usuário disse que o encontro
   aconteceu, o que registrou uma nota de Encontro (kind `"met"`) em `date` para
@@ -529,7 +540,9 @@ Um encontro que o usuário pretende ter com uma ou mais pessoas:
 Excluir uma pessoa a tira de todos os encontros, e exclui um encontro que fica
 sem ninguém. Um encontro que o usuário disse que não aconteceu é excluído.
 Mesclar duas pessoas em Encontrar duplicados coloca a pessoa mantida nos
-encontros da outra.
+encontros da outra. Uma pessoa excluída sai também de `invites`; ao mesclar,
+a pessoa mantida fica com o status da outra se não tiver um próprio naquele
+encontro.
 
 ## Lembretes para combinar um encontro, e lembretes gerais
 
@@ -636,7 +649,8 @@ arquivo que falha é rejeitado por inteiro.
   `createdAt` não vazios, uma `date` que é um dia real do calendário como
   `YYYY-MM-DD`, um `personIds` que é uma lista não vazia de textos não vazios,
   um `time` que, se presente, é `HH:MM`, um `place` e uma `note` que, se
-  presentes, são textos, e um `loggedAt` não vazio, se presente.
+  presentes, são textos, um `loggedAt` não vazio, se presente, e um `invites`
+  que, se presente, é um objeto cujos valores são textos.
 - `arrangeReminders`, quando presente, é uma lista de objetos, cada um com `id`
   e `createdAt` não vazios, um `remindOn` que é um dia real do calendário como
   `YYYY-MM-DD`, um `personIds` que é uma lista não vazia de textos não vazios,

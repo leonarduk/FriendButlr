@@ -12,7 +12,7 @@ description: "FriendButlr's privacy policy: no account, no FriendButlr server, n
 > Esta es una traducción. Si hay alguna diferencia, lo que vale es la versión
 > en inglés, y puede que esta traducción todavía no recoja sus últimos cambios.
 
-Última actualización: 20 de diciembre de 2026. Describe FriendButlr 0.1.0.
+Última actualización: 20 de diciembre de 2026. Describe FriendButlr 0.1.1.
 
 ## La privacidad de un vistazo
 
@@ -80,8 +80,10 @@ Solo lo que tú escribes o importas:
   no tener correo para una persona que no lo usa. Se guardan y se incluyen en
   las copias igual que el resto del cuaderno.
 - Los encuentros que planeas: la fecha y, si los añades, la hora, el lugar y
-  una nota, y quién va a ir. Se guardan y se incluyen en las copias igual que
-  el resto del cuaderno. Ese día, el recordatorio muestra los nombres y el
+  una nota, y quién va a ir, con, si llevas una lista de invitados, si has
+  invitado a cada persona y qué respondió (lo escribes tú: no se les envía
+  nada). Se guardan y se incluyen en las copias igual que el resto del
+  cuaderno. Ese día, el recordatorio muestra los nombres y el
   lugar, salvo que el bloqueo de la app esté activado.
   Añadir al calendario pone un plan en un archivo de calendario (consulta
   Copias de seguridad y exportación).

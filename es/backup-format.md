@@ -527,6 +527,7 @@ Un encuentro que el usuario planea tener con una o más personas:
   "personIds": ["0b9f6c1e-4f5e-4c58-9d0e-2f1f5d1c7a11"],
   "place": "The Crown",
   "note": "Bring the book back",
+  "invites": { "0b9f6c1e-4f5e-4c58-9d0e-2f1f5d1c7a11": "coming" },
   "createdAt": "2026-12-19T10:00:00.000Z",
   "loggedAt": "2027-01-16T08:00:00.000Z",
   "updatedAt": "2027-01-16T08:00:00.000Z"
@@ -537,6 +538,16 @@ Un encuentro que el usuario planea tener con una o más personas:
 - `time`: opcional, la hora local como `HH:MM`.
 - `personIds`: el `id` de cada persona del plan, al menos una.
 - `place`, `note`: texto opcional.
+- `invites`: opcional, la lista de invitados, llevada a mano: el estado de
+  cada persona bajo su `id`, uno de `"invited"` (invitación enviada, sin
+  respuesta aún), `"coming"` (viene), `"maybe"` (quizá) o `"declined"` (no
+  puede). Quien no tiene entrada está sin invitar aún. Solo aparecen personas
+  de `personIds`. Un plan sin este campo, o en el que nadie tiene estado, es
+  un plan sencillo. Un estado que esta versión no conoce (de una posterior) se
+  conserva y se lee como ninguno. Las versiones de antes de las listas de
+  invitados ignoran el campo. Con lista de invitados, Anotarlo anota la nota
+  `"met"` solo para quienes tienen `"coming"`, y para quienes tienen
+  `"maybe"` si el usuario indica que también fueron.
 - `createdAt`: cuándo se añadió, como hora ISO 8601 en UTC.
 - `loggedAt`: opcional. Se pone cuando el usuario indicó que el encuentro se
   hizo, lo que anotó una nota Nos vimos (tipo `"met"`) en `date` para cada
@@ -546,7 +557,9 @@ Un encuentro que el usuario planea tener con una o más personas:
 Eliminar a una persona la quita de todos los planes, y elimina un plan que se
 queda sin nadie. Un plan que el usuario indicó que no se hizo se elimina.
 Combinar dos personas en Buscar duplicados pone a la persona que se mantiene
-en los planes de la otra persona.
+en los planes de la otra persona. Una persona eliminada sale también de
+`invites`; al combinar, la persona que se mantiene toma el estado de la otra
+si no tiene uno propio en ese plan.
 
 ## Recordatorios para organizar un encuentro y recordatorios generales
 
@@ -658,7 +671,8 @@ no pasa la comprobación se rechaza entero.
   `createdAt` no vacíos, una `date` que es un día real del calendario como
   `YYYY-MM-DD`, un `personIds` que es una lista no vacía de textos no vacíos,
   un `time` que, si está presente, es `HH:MM`, un `place` y una `note` que, si
-  están presentes, son textos, y un `loggedAt` no vacío si está presente.
+  están presentes, son textos, un `loggedAt` no vacío si está presente, y un
+  `invites` que, si está presente, es un objeto cuyos valores son textos.
 - `arrangeReminders`, cuando está presente, es una lista de objetos, cada uno
   con `id` y `createdAt` no vacíos, un `remindOn` que es un día real del
   calendario como `YYYY-MM-DD`, un `personIds` que es una lista no vacía de

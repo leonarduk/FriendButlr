@@ -11,7 +11,7 @@ description: "FriendButlr's privacy policy: no account, no FriendButlr server, n
 
 > Cette traduction est fournie pour vous aider. Seule la version anglaise fait foi, et cette traduction peut ne pas refléter ses dernières modifications.
 
-Dernière mise à jour : 20 décembre 2026. Ce texte décrit FriendButlr 0.1.0.
+Dernière mise à jour : 20 décembre 2026. Ce texte décrit FriendButlr 0.1.1.
 
 ## La confidentialité en bref
 
@@ -74,7 +74,9 @@ Uniquement ce que vous saisissez ou importez :
   par exemple pas d’e-mail pour une personne qui ne l’utilise pas. Conservées et sauvegardées comme
   le reste du carnet.
 - Les rendez-vous que vous prévoyez : la date et, si vous les ajoutez, une heure, un lieu et une note,
-  ainsi que les personnes qui viennent. Conservés et sauvegardés comme le reste du carnet. Le
+  ainsi que les personnes qui viennent et, si vous tenez une liste d’invités, si vous avez invité
+  chaque personne et ce qu’elle a répondu (saisi par vous : rien ne leur est envoyé). Conservés
+  et sauvegardés comme le reste du carnet. Le
   jour venu, le rappel affiche les noms et le lieu, sauf si le verrouillage de l’app est activé.
   Ajouter à l’agenda met un rendez-vous prévu dans un fichier d’agenda (voir « Sauvegardes et export »).
 - Les rappels pour organiser un rendez-vous (Me rappeler d’organiser) et les rappels généraux
