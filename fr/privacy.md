@@ -92,6 +92,10 @@ son panneau Filtres ouvert, sur cet appareil uniquement.
 Sur chaque appareil, il enregistre le jour où l’app a été ouverte pour la dernière fois (et la fois
 d’avant), sur cet appareil uniquement, pour qu’après une absence la page À venir commence par quelques
 personnes plutôt que par tout le monde ; ce n’est pas inclus dans les sauvegardes et ne se synchronise pas.
+Il enregistre aussi le jour où une sauvegarde y a été restaurée ou importée pour la dernière fois,
+pour que ce qu’elle apporte ne soit pas accueilli comme un retour après une absence, et la date de
+première utilisation de l’app sur cet appareil, pour que le rappel de sauvegarde compte à partir de là ;
+les deux restent sur cet appareil uniquement, ne sont pas inclus dans les sauvegardes et ne se synchronisent pas.
 Si vous choisissez une langue dans Paramètres, il retient ce choix, sur cet appareil
 uniquement ; sinon, il lit la langue réglée sur l’appareil. Toutes les
 traductions de l’app font partie de l’app : aucune n’est téléchargée.
@@ -128,6 +132,16 @@ sauvegarde si votre carnet compte pour vous.
 Il n’y en a pas. FriendButlr n’a pas de connexion à un compte, pas de serveur qui reçoit des données, et pas de
 code de statistiques d’utilisation, de publicité, de rapports de plantage ou de suivi. Les personnes qui créent
 FriendButlr ne peuvent pas voir votre carnet et ne pourraient le remettre à personne.
+
+FriendButlr est payant après un essai gratuit. Une copie de Google Play ou du
+Microsoft Store demande à cette boutique si vous avez acheté la version
+complète : à l’ouverture, et quand vous appuyez sur Acheter ou Restaurer
+l’achat. La boutique répond à partir de votre propre compte, selon sa propre
+politique de confidentialité. FriendButlr n’envoie rien d’autre avec cette
+question, et rien de votre carnet. Une copie qui ne vient pas d’une boutique ne
+demande rien. Le jour où l’essai a commencé, et le fait qu’un achat a été
+trouvé, sont conservés sur l’appareil uniquement, et ne figurent ni dans les
+sauvegardes ni dans le fichier de synchronisation.
 
 ## Connexions réseau
 

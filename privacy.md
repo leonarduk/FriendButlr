@@ -88,6 +88,10 @@ Filters panel open, on that device only.
 On every device it stores the day the app was last opened (and the one before
 that), on that device only, so that after time away Upcoming starts with a few
 people rather than everyone; this is not in backups and does not sync.
+It also stores the day a backup was last restored or imported there, so what
+that backup brings is not greeted as a return from time away, and when the app
+was first used on that device, so the reminder to back up counts from then;
+both stay on that device only, are not in backups and do not sync.
 If you choose a language in Settings, it remembers that choice, on that device
 only; otherwise it reads which language the device is set to. All the app's
 translations are part of the app: none is downloaded.
@@ -126,6 +130,15 @@ backup if the notebook matters to you.
 There are none. FriendButlr has no sign-in, no server that receives data, and no
 analytics, advertising, crash reporting or tracking code. The people who make
 FriendButlr cannot see your notebook and could not hand it to anyone.
+
+FriendButlr is paid for after a free trial. A copy from Google Play or the
+Microsoft Store asks that store whether you have bought the full version: when
+it opens, and when you press Buy or Restore purchase. The store answers from
+your own store account, under its own privacy policy. FriendButlr sends nothing
+else with the question, and nothing from your notebook. A copy that is not
+from a store asks nothing. The day the trial started, and whether a purchase
+was found, are kept on the device only, and are not in backups or the sync
+file.
 
 If you install FriendButlr from the Microsoft Store, Microsoft handles the
 download and updates under its own privacy statement, and tells the publisher
