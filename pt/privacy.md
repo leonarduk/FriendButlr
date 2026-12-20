@@ -97,6 +97,11 @@ Em todos os dispositivos, ele guarda o dia em que o app foi aberto pela última
 vez (e o anterior), só naquele dispositivo, para que, depois de um tempo
 afastado, Próximos comece com algumas pessoas em vez de todo mundo; isso não
 vai para os backups e não é sincronizado.
+Ele também guarda o dia em que um backup foi restaurado ou importado pela última
+vez naquele dispositivo, para que o que ele traz não seja tratado como uma volta
+depois de um tempo afastado, e quando o app foi usado pela primeira vez naquele
+dispositivo, para que o lembrete de fazer backup conte a partir daí; os dois
+ficam só naquele dispositivo, não vão para os backups e não são sincronizados.
 Se você escolher um idioma em Ajustes, ele lembra essa escolha, só
 naquele dispositivo; caso contrário, ele lê o idioma em que o dispositivo está
 configurado. Todas as traduções do app fazem parte do app: nenhuma é baixada.
@@ -136,6 +141,15 @@ Não existem. O FriendButlr não tem login, nenhum servidor que receba dados e
 nenhum código de estatísticas de uso, publicidade, relatório de falhas ou
 rastreamento. As pessoas que fazem o FriendButlr não conseguem ver seu caderno
 e não teriam como entregá-lo a ninguém.
+
+O FriendButlr é pago depois de um teste grátis. Uma cópia do Google Play ou da
+Microsoft Store pergunta a essa loja se você comprou a versão completa: ao
+abrir, e quando você toca em Comprar ou Restaurar compra. A loja responde a
+partir da sua própria conta da loja, conforme a política de privacidade dela.
+O FriendButlr não envia mais nada com a pergunta, nem nada do seu caderno. Uma
+cópia que não vem de uma loja não pergunta nada. O dia em que o teste começou,
+e se uma compra foi encontrada, ficam só no dispositivo, e não estão nos
+backups nem no arquivo de sincronização.
 
 ## Conexões com a internet
 

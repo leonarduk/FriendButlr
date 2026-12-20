@@ -94,6 +94,11 @@ Filter-Bereich offen gelassen hast, nur auf diesem Gerät.
 Auf jedem Gerät speichert es den Tag, an dem die App zuletzt geöffnet wurde (und den
 davor), nur auf diesem Gerät, damit Demnächst nach einer Pause mit ein paar Personen
 beginnt statt mit allen; das ist nicht in Sicherungen enthalten und wird nicht abgeglichen.
+Es speichert auch den Tag, an dem dort zuletzt eine Sicherung wiederhergestellt oder
+importiert wurde, damit das, was sie mitbringt, nicht als Rückkehr nach einer Pause gilt,
+und wann die App auf diesem Gerät zuerst benutzt wurde, damit die Erinnerung ans Sichern
+ab dann zählt; beides bleibt nur auf diesem Gerät, ist nicht in Sicherungen enthalten und
+wird nicht abgeglichen.
 Wenn du in den Einstellungen eine Sprache wählst, merkt es sich diese Wahl, nur auf
 diesem Gerät; sonst liest es aus, auf welche Sprache das Gerät eingestellt ist. Alle
 Übersetzungen der App gehören zur App: Keine wird heruntergeladen.
@@ -130,6 +135,16 @@ eine Sicherung, wenn dir das Notizbuch wichtig ist.
 Gibt es nicht. FriendButlr hat keine Anmeldung, keinen Server, der Daten empfängt, und
 keinen Code für Analyse, Werbung, Absturzberichte oder Tracking. Die Leute, die
 FriendButlr entwickeln, können dein Notizbuch nicht sehen und könnten es niemandem geben.
+
+FriendButlr kostet nach einer kostenlosen Testphase Geld. Eine Ausgabe von
+Google Play oder aus dem Microsoft Store fragt diesen Store, ob du die
+Vollversion gekauft hast: beim Öffnen und wenn du auf „Kaufen“ oder „Kauf
+wiederherstellen“ tippst. Der Store antwortet aus deinem eigenen Store-Konto,
+nach seiner eigenen Datenschutzerklärung. FriendButlr sendet mit dieser Frage
+nichts anderes und nichts aus deinem Notizbuch. Eine Ausgabe, die nicht aus
+einem Store kommt, fragt nichts. Der Tag, an dem die Testphase begann, und ob
+ein Kauf gefunden wurde, bleiben nur auf dem Gerät und sind weder in
+Sicherungen noch in der Sync-Datei.
 
 ## Netzwerkverbindungen
 
