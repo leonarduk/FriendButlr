@@ -4,6 +4,8 @@ permalink: /backup-format/
 description: "The FriendButlr backup file format: one JSON file holding the whole notebook, described so it can be read without the app."
 ---
 
+**English** · [Deutsch](../de/backup-format/) · [Español](../es/backup-format/) · [Français](../fr/backup-format/) · [Português](../pt/backup-format/)
+
 # FriendButlr backup file format
 
 A FriendButlr backup is one JSON file holding everything in the notebook. This
@@ -27,8 +29,10 @@ writes.
 - **Not encrypted, unless you set a backup password** (Settings, Backups):
   then the file is the envelope described under "Password-protected
   backups", and the content below is what is inside it. Without a password
-  anyone who can open the file can read it. The `friendbutlr-sync.json` file is
-  never encrypted, whatever the password setting.
+  anyone who can open the file can read it. The `friendbutlr-sync.json` file
+  (and its copies) does not follow the backup password: it is encrypted only
+  when Encrypt the sync file is on, with its own password, described under
+  "Encrypted sync files".
 - **Complete**: every person, date, note, recommendation, pinned fact,
   link between people, photo, tag and contact type you changed or added
   is in the file.
@@ -708,6 +712,39 @@ envelope with another `version`, `kdf.name`, `kdf.hash` or `cipher.name`, an
 `iv` that is not 12 bytes, or `iterations` above 10,000,000.
 
 Any PBKDF2 and AES-GCM implementation can open one.
+
+## Encrypted sync files
+
+With Encrypt the sync file on (Settings, Phone and computer), the sync file
+`friendbutlr-sync.json`, and any copy of it a device writes or sends, is the
+same envelope as a password-protected backup, made with the sync file's own
+password rather than the backup password. It opens with Import backup and that
+password like any protected backup, and decrypted it is an ordinary sync file.
+
+What differs is the salt. Every device that syncs keeps the same key: the
+first device to encrypt makes the salt, and a device that finds a file whose
+`kdf.salt` and `kdf.iterations` it has no key for asks for the password once,
+makes the key with that file's salt, and keeps it, writing every later file
+with it. So the devices end up sharing one salt, and each opens the other's
+file without asking. Changing the password makes a new salt; each other device
+then asks for the new password once.
+
+A reader must not write over `friendbutlr-sync.json` unless it has opened and
+merged it first. FriendButlr writes nothing while the file is encrypted with a
+password it does not have or was given wrongly, so a device without the
+password leaves the file exactly as it is.
+
+A device that encrypts does not merge an unencrypted sync file, or an
+unencrypted `friendbutlr-sync-*.json` copy, on its own: anyone who can write
+to the folder could have put it there, without needing the password. It asks
+first (Merge it, or Leave it). Merge it merges the file and writes the sync
+file encrypted again; Leave it merges nothing from those files, does not
+remove them, and does not write over an unencrypted `friendbutlr-sync.json`.
+Turning encryption off therefore means turning it off on each device.
+
+The MCP server (`mcp/`), given the password, writes its
+`friendbutlr-sync-ai-*.json` files as envelopes with the sync file's salt, so
+the app opens them with the key it keeps.
 
 ## Planned changes
 

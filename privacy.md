@@ -4,6 +4,8 @@ permalink: /privacy/
 description: "FriendButlr's privacy policy: no account, no FriendButlr server, no analytics or advertising. Your notebook stays on your device."
 ---
 
+**English** · [Deutsch](../de/privacy/) · [Español](../es/privacy/) · [Français](../fr/privacy/) · [Português](../pt/privacy/)
+
 # FriendButlr privacy policy
 
 Last updated 20 December 2026. This describes FriendButlr 0.1.0.
@@ -417,15 +419,17 @@ password is not stored and cannot be recovered: if you forget it, those files
 cannot be opened. The device keeps the key made from the password so that
 automatic backups can be encrypted, which protects the files once they leave
 the device and not the notebook on the device itself. The `friendbutlr-sync.json`
-file described below is not encrypted by this password. Setting a password
+file described below is not encrypted by this password; it has its own
+(Encrypt the sync file, below). Setting a password
 replaces the unprotected automatic backups FriendButlr saved earlier with a
 protected one; backups you exported earlier are left as they are.
 
 ## Phone and computer
 
 To have the same notebook on two devices, FriendButlr writes a file called
-`friendbutlr-sync.json`, in the backup format and not encrypted, and merges the
-copy your other device wrote. FriendButlr does not send this file anywhere and
+`friendbutlr-sync.json`, in the backup format, and merges the copy your other
+device wrote. It is not encrypted unless you turn on Encrypt the sync file
+(below). FriendButlr does not send this file anywhere and
 does not sign in to anything. It reaches the other device only if you keep it
 in a folder that your own cloud drive (OneDrive, Google Drive, Dropbox)
 syncs, and then that service holds a copy under its terms, not FriendButlr's.
@@ -441,6 +445,21 @@ syncs, and then that service holds a copy under its terms, not FriendButlr's.
 The file also records what you deleted (which record, and when, not its
 contents) for 365 days, so the other device can delete it too.
 
+**Encrypt the sync file** (optional, off by default): with a password you
+choose, the sync file is encrypted on the device before it is written or sent
+(PBKDF2-HMAC-SHA-256 and AES-256-GCM, as for protected backups), so your
+cloud drive, and anyone who can open the folder, holds only the encrypted
+file. Every device that syncs needs the same password. The password is not
+stored and cannot be recovered; each device keeps the key made from it (in
+the app's own storage on that device, not in backups or the sync file) so it
+can sync without asking each time. A device without the password, or given
+the wrong one, does not read, merge or write over the file. A device that
+encrypts asks before it merges a sync file that is not encrypted, since
+anyone who can write to the folder could have put one there; if you choose
+Leave it, nothing is merged from that file. Like the backup
+password, this protects the file once it leaves the device, not the notebook
+on the device itself.
+
 ### AI assistants
 
 The source code includes an optional program, the FriendButlr MCP server
@@ -451,8 +470,9 @@ not part of the app and nothing runs it unless you set it up. When you do,
 whatever the assistant reads through it, which can be anything in your
 notebook, is sent to the company that runs the assistant, under that
 company's terms, not FriendButlr's. The changes it makes are saved as extra
-files named `friendbutlr-sync-ai-` followed by a time and `.json`, not
-encrypted, which the app merges and removes on its next sync. It never
+files named `friendbutlr-sync-ai-` followed by a time and `.json`, which the
+app merges and removes on its next sync. They are encrypted when the sync file
+is, with the password you give the server. It never
 writes `friendbutlr-sync.json` and never changes or deletes a file it did not make.
 
 ## Android system backup
@@ -476,7 +496,7 @@ ERASE to confirm). Forgot PIN? on the lock screen does the same. It deletes,
 on this device:
 
 - both of FriendButlr's databases (the notebook, and the backup state with any
-  backup password key), deleted rather than emptied;
+  backup password key and sync file key), deleted rather than emptied;
 - every setting FriendButlr keeps in the app's local storage, including the
   app lock and PIN, reminder and widget settings, sort order, whether the People
   filters are open, language and text size;
