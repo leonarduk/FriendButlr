@@ -11,13 +11,14 @@ description: "Die Datenschutzerklärung von FriendButlr: kein Konto, kein Friend
 
 *Dies ist eine Übersetzung. Maßgeblich ist die englische Fassung; diese Übersetzung kann hinter ihr zurückliegen.*
 
-Zuletzt aktualisiert am 20. Dezember 2026. Sie beschreibt FriendButlr 0.2.2.
+Zuletzt aktualisiert am 24. Dezember 2026. Sie beschreibt FriendButlr 0.2.3.
 
 ## Datenschutz auf einen Blick
 
 - Kein Konto und kein FriendButlr-Server.
 - Keine Analyse, keine Werbung und keine Absturzberichte.
-- Der eigene Code der App stellt keine Netzwerkanfragen.
+- Der eigene Code der App stellt keine Netzwerkanfragen. Eine Ausgabe aus einem
+  App-Store fragt diesen Store, ob du sie gekauft hast, und nach dem Preis.
 - Dein Notizbuch bleibt auf deinem Gerät. Etwas verlässt es nur, wenn du es
   selbst weitergibst: wenn du eine Sicherung oder eine Sync-Datei exportierst
   oder auf eine Schaltfläche wie Anrufen oder In Karten öffnen tippst. Auch die
@@ -141,13 +142,20 @@ FriendButlr entwickeln, können dein Notizbuch nicht sehen und könnten es niema
 
 FriendButlr kostet nach einer kostenlosen Testphase Geld. Eine Ausgabe von
 Google Play oder aus dem Microsoft Store fragt diesen Store, ob du die
-Vollversion gekauft hast: beim Öffnen und wenn du auf „Kaufen“ oder „Kauf
+Vollversion gekauft hast und was sie kostet: beim Öffnen, wenn du die
+Einstellungen öffnest und wenn du auf „Kaufen“ oder „Kauf
 wiederherstellen“ tippst. Der Store antwortet aus deinem eigenen Store-Konto,
 nach seiner eigenen Datenschutzerklärung. FriendButlr sendet mit dieser Frage
 nichts anderes und nichts aus deinem Notizbuch. Eine Ausgabe, die nicht aus
 einem Store kommt, fragt nichts. Der Tag, an dem die Testphase begann, und ob
 ein Kauf gefunden wurde, bleiben nur auf dem Gerät und sind weder in
 Sicherungen noch in der Sync-Datei.
+
+In der Ausgabe aus dem Microsoft Store fragt FriendButlr Windows, und Windows
+fragt Microsoft über das Internet, mit dem Microsoft-Konto, das du im Store
+verwendest. Du bezahlst im eigenen Fenster des Stores. FriendButlr erfährt nur,
+ob der Kauf geklappt hat: Es sieht weder deinen Namen noch dein Konto noch, wie
+du bezahlt hast.
 
 ## Netzwerkverbindungen
 
@@ -162,7 +170,8 @@ läuft, stellt einige:
 - **Android-App**: Die Dateien der App stecken in der App, es wird also nichts
   heruntergeladen, wenn sie läuft.
 - **Windows-App**: Die Dateien der App stecken in der App, und sie aktualisiert sich
-  nicht selbst. Sie baut auf Electron auf, das die Browser-Engine Chromium enthält.
+  nicht selbst. Die Ausgabe aus dem Microsoft Store lässt Windows den Store nach
+  deinem Kauf und dem Preis fragen, wie oben beschrieben. Sie baut auf Electron auf, das die Browser-Engine Chromium enthält.
   Die Rechtschreibprüfung von Chromium kann eine Wörterbuchdatei für deine Sprache
   von Googles Servern herunterladen. Diese Anfrage enthält nicht, was du tippst.
   Das wurde noch nicht auf einem Windows-PC gemessen.

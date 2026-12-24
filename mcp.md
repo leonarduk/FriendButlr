@@ -56,7 +56,7 @@ restart the computer and try again.
 ## Step 2: Download the server
 
 The server is a single file named `FriendButlr-<version>-mcp.mjs`, such as
-`FriendButlr-0.2.2-mcp.mjs`. Download it from the **Assets** list of the
+`FriendButlr-0.2.3-mcp.mjs`. Download it from the **Assets** list of the
 [latest FriendButlr release](https://github.com/leonarduk/FriendButlr/releases/latest)
 (all versions are on the
 [releases page](https://github.com/leonarduk/FriendButlr/releases)). It is

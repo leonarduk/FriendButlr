@@ -8,13 +8,14 @@ description: "FriendButlr's privacy policy: no account, no FriendButlr server, n
 
 # FriendButlr privacy policy
 
-Last updated 20 December 2026. This describes FriendButlr 0.2.2.
+Last updated 24 December 2026. This describes FriendButlr 0.2.3.
 
 ## Privacy at a glance
 
 - No account, and no FriendButlr server.
 - No analytics, advertising or crash reporting.
-- The app's own code makes no network requests.
+- The app's own code makes no network requests. A copy from an app store asks
+  that store whether you have bought it, and the price.
 - Your notebook stays on your device. Something leaves it only when you
   send it: you export a backup or a sync file, or press a button such as
   Call or Open in maps. Your device's own backup may also include it.
@@ -135,17 +136,23 @@ analytics, advertising, crash reporting or tracking code. The people who make
 FriendButlr cannot see your notebook and could not hand it to anyone.
 
 FriendButlr is paid for after a free trial. A copy from Google Play or the
-Microsoft Store asks that store whether you have bought the full version: when
-it opens, and when you press Buy or Restore purchase. The store answers from
+Microsoft Store asks that store whether you have bought the full version, and
+its price: when it opens, when you open Settings, and when you press Buy or
+Restore purchase. The store answers from
 your own store account, under its own privacy policy. FriendButlr sends nothing
 else with the question, and nothing from your notebook. A copy that is not
 from a store asks nothing. The day the trial started, and whether a purchase
 was found, are kept on the device only, and are not in backups or the sync
 file.
 
+In the copy from the Microsoft Store, FriendButlr asks Windows, and Windows
+asks Microsoft over the internet, using the Microsoft account you use in the
+Store. You pay in the Store's own window. FriendButlr is told only whether the
+purchase went through: it never sees your name, your account or how you paid.
+
 If you install FriendButlr from the Microsoft Store, Microsoft handles the
 download and updates under its own privacy statement, and tells the publisher
-how many people installed it. Windows may also send Microsoft a report when an
+how many people installed it and bought it. Windows may also send Microsoft a report when an
 app crashes, depending on your Windows diagnostic data settings, and Microsoft
 can share those reports with the app's publisher. FriendButlr adds nothing to
 them.
@@ -163,7 +170,9 @@ makes some:
 - **Android app**: the app's files are inside the app, so nothing is
   downloaded when it runs.
 - **Windows app**: the app's files are inside the app, and it does not update
-  itself (the copy from the Microsoft Store is updated by the Store). It is
+  itself (the copy from the Microsoft Store is updated by the Store, and has
+  Windows ask the Store about your purchase and the price, as described
+  above). It is
   built on Electron, which includes the Chromium browser engine. Chromium's
   spell checker can download a dictionary file for your language from
   Google's servers. That request does not contain what you
