@@ -12,7 +12,7 @@ description: "FriendButlr's privacy policy: no account, no FriendButlr server, n
 > Esta é uma tradução. A versão em inglês é a que vale; esta tradução pode
 > estar desatualizada em relação a ela.
 
-Última atualização em 20 de dezembro de 2026. Este texto descreve o FriendButlr 0.1.1.
+Última atualização em 20 de dezembro de 2026. Este texto descreve o FriendButlr 0.2.2.
 
 ## Privacidade em resumo
 
@@ -56,7 +56,8 @@ Só o que você digita ou importa:
   e com que frequência você quer colocar o papo em dia.
   Se você pausou ou adiou os lembretes dela, e desde quando, também fica
   guardado junto.
-- Datas para lembrar de cada pessoa, como aniversários.
+- Datas para lembrar de cada pessoa, como aniversários. Quando você marca uma
+  como vista em Próximos, o dia fica guardado com ela.
 - Seu registro de ligações, encontros, mensagens e notas de cada pessoa,
   incluindo o texto que você ditou (veja "Ditar uma nota"). Gravações não são
   guardadas.

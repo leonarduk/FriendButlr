@@ -11,7 +11,7 @@ description: "FriendButlr's privacy policy: no account, no FriendButlr server, n
 
 > Cette traduction est fournie pour vous aider. Seule la version anglaise fait foi, et cette traduction peut ne pas refléter ses dernières modifications.
 
-Dernière mise à jour : 20 décembre 2026. Ce texte décrit FriendButlr 0.1.1.
+Dernière mise à jour : 20 décembre 2026. Ce texte décrit FriendButlr 0.2.2.
 
 ## La confidentialité en bref
 
@@ -54,7 +54,8 @@ Uniquement ce que vous saisissez ou importez :
   et la fréquence à laquelle vous voulez prendre de ses nouvelles.
   Le fait que vous ayez mis ses rappels en pause ou que vous les ayez reportés, et depuis quand, est
   enregistré avec elle.
-- Les dates à retenir pour chaque personne, comme les anniversaires.
+- Les dates à retenir pour chaque personne, comme les anniversaires. Quand vous
+  en marquez une comme notée dans À venir, le jour est enregistré avec elle.
 - Votre historique d’appels, de rendez-vous, de messages et de notes pour chaque personne,
   y compris le texte que vous avez dicté (voir « Dicter une note »). Les enregistrements audio ne sont pas
   conservés.

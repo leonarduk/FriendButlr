@@ -8,7 +8,7 @@ description: "FriendButlr's privacy policy: no account, no FriendButlr server, n
 
 # FriendButlr privacy policy
 
-Last updated 20 December 2026. This describes FriendButlr 0.1.1.
+Last updated 20 December 2026. This describes FriendButlr 0.2.2.
 
 ## Privacy at a glance
 
@@ -50,7 +50,8 @@ Only what you type in or import:
   and how often you want to catch up.
   Whether you have paused or snoozed their reminders, and since when, is
   stored with them.
-- Dates to remember for each person, such as birthdays.
+- Dates to remember for each person, such as birthdays. When you acknowledge
+  one on Upcoming, the day you did is stored with it.
 - Your log of calls, meet-ups, messages and notes for each person,
   including text you dictated (see "Dictating a note"). Recordings are not
   stored.

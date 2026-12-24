@@ -56,7 +56,7 @@ restart the computer and try again.
 ## Step 2: Download the server
 
 The server is a single file named `FriendButlr-<version>-mcp.mjs`, such as
-`FriendButlr-0.1.1-mcp.mjs`. Download it from the **Assets** list of the
+`FriendButlr-0.2.2-mcp.mjs`. Download it from the **Assets** list of the
 [latest FriendButlr release](https://github.com/leonarduk/FriendButlr/releases/latest)
 (all versions are on the
 [releases page](https://github.com/leonarduk/FriendButlr/releases)). It is
@@ -240,9 +240,25 @@ the server prints a note asking you to rename it to `FRIENDBUTLR_SYNC_PASSWORD`.
 - add and change planned meet-ups, and mark one as happened;
 - add and change reminders to arrange a meet-up, and general reminders.
 
+**Prompts** (offered with `--read-only` too, if your assistant lists MCP prompts):
+
+- `prepare_for_meeting` (who): their pinned facts, recent notes and things to ask;
+- `weekly_catch_up_plan`: who to contact this week, from who is due and what is coming up;
+- `log_a_call` (who, what was said): after you confirm, logs the call and a note. This
+  needs the changing tools, so it does nothing with `--read-only`;
+- `draft_message` (who, occasion): a short draft from what is recorded about them. The
+  assistant can't send anything.
+
 Every change can be tried first as a dry run, which says what would change and
 writes nothing. Deleting a person, and changing many people at once, also need
 the assistant to confirm.
+
+**How the assistant is told about each tool.** Every tool carries a title and
+the standard MCP hints, so a client such as Claude can decide when to ask you
+first: the reading tools are marked read-only; the changing tools are not. Deleting a
+person, removing a link and changing many people at once are marked destructive;
+adding things and editing one person are not. None of them reach beyond your
+sync folder (the open-world hint is off).
 
 ## What it can't do
 

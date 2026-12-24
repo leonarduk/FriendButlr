@@ -250,6 +250,13 @@ que sí lo tenga.
 - `month`: número entero, de 1 a 12.
 - `day`: número entero, de 1 a 31.
 - `year`: número entero opcional. Se omite cuando no se conoce el año.
+- `acknowledgedOn`: fecha local opcional, `YYYY-MM-DD`: el día de la vez que
+  se marcó como vista en Próximos. Mientras coincida con el día en que la
+  fecha cae la próxima vez, esa vez no aparece en Próximos; la del año
+  siguiente ya no coincide, así que vuelve a aparecer. Los recordatorios, el
+  widget e Imprimir fechas no la tienen en cuenta. Un valor que no es un día
+  real como `YYYY-MM-DD` se descarta al importar, en lugar de rechazar el
+  archivo.
 
 ## Notas
 
