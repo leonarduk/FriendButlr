@@ -257,6 +257,13 @@ gilt als älter als jeder Datensatz, der es hat.
 - `day`: ganze Zahl, 1 bis 31.
 - `year`: optionale ganze Zahl. Wird weggelassen, wenn das Jahr nicht bekannt
   ist.
+- `acknowledgedOn`: optionales lokales Kalenderdatum, `YYYY-MM-DD`: der Tag
+  des Vorkommens, das in Demnächst abgehakt wurde. Solange es dem Tag
+  entspricht, auf den der Tag als Nächstes fällt, steht dieses Vorkommen nicht
+  in Demnächst; das Vorkommen im nächsten Jahr passt nicht mehr dazu und wird
+  wieder angezeigt. Erinnerungen, das Widget und „Tage drucken“ beachten es
+  nicht. Ein Wert, der kein echter Kalendertag als `YYYY-MM-DD` ist, wird beim
+  Import weggelassen, statt die Datei abzulehnen.
 
 ## Notizen
 

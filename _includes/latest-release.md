@@ -1,1 +1,1 @@
-Latest version: **0.1.1**, released 20 December 2026. [What's new]({{ "/releases/" | relative_url }})
+Latest version: **0.2.2**, released 24 December 2026. [What's new]({{ "/releases/" | relative_url }})

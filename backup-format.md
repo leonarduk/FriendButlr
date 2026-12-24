@@ -225,6 +225,12 @@ existed, counts as older than any record that has one.
 - `month`: whole number, 1 to 12.
 - `day`: whole number, 1 to 31.
 - `year`: optional whole number. Left out when the year is not known.
+- `acknowledgedOn`: optional local calendar date, `YYYY-MM-DD`: the day of
+  the occurrence that was acknowledged on Upcoming. While it equals the day
+  the date next falls on, that occurrence is not listed on Upcoming; the next
+  year's occurrence no longer matches, so it is listed again. Reminders, the
+  widget and Print dates ignore it. A value that is not a real calendar day as
+  `YYYY-MM-DD` is dropped on import rather than failing the file.
 
 ## Notes
 

@@ -238,6 +238,13 @@ qualquer registro que o tenha.
 - `month`: número inteiro, de 1 a 12.
 - `day`: número inteiro, de 1 a 31.
 - `year`: número inteiro opcional. Fica de fora quando o ano não é conhecido.
+- `acknowledgedOn`: data local opcional, `YYYY-MM-DD`: o dia da ocorrência
+  marcada como vista em Próximos. Enquanto for igual ao dia em que a data cai
+  da próxima vez, essa ocorrência não aparece em Próximos; a do ano seguinte
+  já não corresponde, então volta a aparecer. Os lembretes, o widget e
+  Imprimir datas não a levam em conta. Um valor que não é um dia real no
+  formato `YYYY-MM-DD` é descartado na importação, em vez de recusar o
+  arquivo.
 
 ## Notas
 

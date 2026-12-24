@@ -11,7 +11,7 @@ description: "Die Datenschutzerklärung von FriendButlr: kein Konto, kein Friend
 
 *Dies ist eine Übersetzung. Maßgeblich ist die englische Fassung; diese Übersetzung kann hinter ihr zurückliegen.*
 
-Zuletzt aktualisiert am 20. Dezember 2026. Sie beschreibt FriendButlr 0.1.1.
+Zuletzt aktualisiert am 20. Dezember 2026. Sie beschreibt FriendButlr 0.2.2.
 
 ## Datenschutz auf einen Blick
 
@@ -55,7 +55,8 @@ Nur das, was du eintippst oder importierst:
   und wie oft du dich bei ihr melden möchtest.
   Ob du ihre Erinnerungen pausiert oder zurückgestellt hast, und seit wann, wird
   bei ihr gespeichert.
-- Daten, die du dir für jede Person merken willst, etwa Geburtstage.
+- Daten, die du dir für jede Person merken willst, etwa Geburtstage. Wenn du
+  einen in Demnächst abhakst, wird der Tag dazu gespeichert.
 - Dein Verlauf von Anrufen, Treffen, Nachrichten und Notizen zu jeder Person,
   einschließlich Text, den du diktiert hast (siehe „Eine Notiz diktieren“). Aufnahmen
   werden nicht gespeichert.

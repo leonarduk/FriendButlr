@@ -259,6 +259,13 @@ existence, compte comme plus ancien que tout enregistrement qui en a un.
 - `month` : nombre entier, de 1 à 12.
 - `day` : nombre entier, de 1 à 31.
 - `year` : nombre entier facultatif. Omis quand l’année n’est pas connue.
+- `acknowledgedOn` : date locale facultative, `YYYY-MM-DD` : le jour de
+  l’occurrence marquée comme notée dans À venir. Tant qu’elle est égale au
+  jour où la date tombe la prochaine fois, cette occurrence n’apparaît pas
+  dans À venir ; celle de l’année suivante ne correspond plus, elle réapparaît
+  donc. Les rappels, le widget et Imprimer les dates n’en tiennent pas compte.
+  Une valeur qui n’est pas un vrai jour au format `YYYY-MM-DD` est ignorée à
+  l’import au lieu de faire refuser le fichier.
 
 ## Notes
 
