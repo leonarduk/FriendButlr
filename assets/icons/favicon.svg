@@ -1,5 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" fill="#23695c"/>
-  <circle cx="212" cy="256" r="92" fill="none" stroke="#f5f1e8" stroke-width="34"/>
-  <circle cx="300" cy="256" r="92" fill="none" stroke="#f2b879" stroke-width="34"/>
+  <rect width="512" height="512" fill="#1e2b4a"/>
+  <!-- A notebook with a heart on its cover: a private notebook for the people
+       you care about. Kept inside the central 60% so a maskable crop never
+       cuts it. The heart sits in a heart-shaped hole in the cover, so it still
+       shows in the one-colour (themed and tinted) icons. Absolute M, L, C and
+       Z path commands only: scripts/icon-layers.mjs measures them. -->
+  <rect x="330" y="126" width="34" height="264" rx="12" fill="#e6dcc4"/>
+  <rect x="150" y="114" width="30" height="286" rx="12" fill="#d9a441"/>
+  <path fill-rule="evenodd" fill="#f7f0e1" d="M186 114 L330 114 C341 114 350 123 350 134 L350 380 C350 391 341 400 330 400 L186 400 Z M270 312.5 C235.9 285.7 214 263.8 214 241.9 C214 223.7 227.4 211.5 243.2 211.5 C255.4 211.5 265.1 218.8 270 228.5 C274.9 218.8 284.6 211.5 296.8 211.5 C312.6 211.5 326 223.7 326 241.9 C326 263.8 304.1 285.7 270 312.5 Z"/>
+  <path fill="#e0584a" d="M270 303.5 C242 281.5 224 263.5 224 245.5 C224 230.5 235 220.5 248 220.5 C258 220.5 266 226.5 270 234.5 C274 226.5 282 220.5 292 220.5 C305 220.5 316 230.5 316 245.5 C316 263.5 298 281.5 270 303.5 Z"/>
+  <path fill="#e0584a" d="M284 94 L316 94 L316 180 L300 166 L284 180 Z"/>
 </svg>
