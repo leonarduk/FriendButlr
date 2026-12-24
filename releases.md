@@ -8,7 +8,7 @@ description: "What changed in each version of FriendButlr, newest first."
 
 What changed in each version, newest first.
 
-FriendButlr is not in the app stores yet. [Get the app](../get/) says where each version stands.
+Get FriendButlr from [the Microsoft Store](https://apps.microsoft.com/detail/9N3TDXV9L5FV). [Get the app](../get/) has more on each device.
 
 ## 0.2.3
 

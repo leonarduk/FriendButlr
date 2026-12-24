@@ -1,15 +1,16 @@
 ---
 title: Get the app
 permalink: /get/
-description: "Where each version of FriendButlr stands: Android, Windows, Linux, web browsers, iPhone and iPad. None is available to download yet."
+description: "Where each version of FriendButlr stands: on Windows from the Microsoft Store now; Android, Linux, web browsers, iPhone and iPad to come."
 ---
 
 # Get FriendButlr
 
-FriendButlr is being made for Android phones and tablets, Windows, Linux, web
-browsers, and iPhone and iPad. **None of these is available to download yet.**
-This page says where each one stands, and will be updated as each becomes
-available, with a link and short notes on installing it.
+**FriendButlr is available now for Windows, from the
+[Microsoft Store](https://apps.microsoft.com/detail/9N3TDXV9L5FV).** It is also
+being made for Android phones and tablets, Linux, web browsers, and iPhone and
+iPad. This page says where each one stands, and will be updated as each becomes
+available.
 
 ## Your notebook lives on each device
 
@@ -28,15 +29,15 @@ save a backup to a folder you choose, up to once a day.
 
 ## Windows
 
-**Not available yet.** The Windows app is coming. It will come as an
-installer you download.
+**[Get FriendButlr from the Microsoft Store](https://apps.microsoft.com/detail/9N3TDXV9L5FV).**
+The Store installs it and keeps it up to date.
 
-When it is available, Windows will warn you about it at first. The installer
-is not yet code-signed, so Windows does not know who made it and shows a blue
-"Windows protected your PC" box, saying the publisher is unknown. That warning
-is expected: it is about the missing signature, not about anything Windows
-found in the file. To go ahead, choose **More info**, then **Run anyway**.
-The installer will be signed later, so that Windows can show who made it.
+It is free until 19 January 2027, and if you get it by then it is yours to
+keep. After that it is a one-off purchase with a free trial, and no
+subscription.
+
+If you use it, an honest review in the Store helps other people decide whether
+it is for them.
 
 ## Linux
 
