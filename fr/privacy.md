@@ -11,13 +11,14 @@ description: "FriendButlr's privacy policy: no account, no FriendButlr server, n
 
 > Cette traduction est fournie pour vous aider. Seule la version anglaise fait foi, et cette traduction peut ne pas refléter ses dernières modifications.
 
-Dernière mise à jour : 20 décembre 2026. Ce texte décrit FriendButlr 0.2.2.
+Dernière mise à jour : 24 décembre 2026. Ce texte décrit FriendButlr 0.2.3.
 
 ## La confidentialité en bref
 
 - Pas de compte, et pas de serveur FriendButlr.
 - Pas de statistiques d’utilisation, pas de publicité, pas de rapports de plantage.
-- Le code de l’app lui-même n’envoie aucune requête sur le réseau.
+- Le code de l’app lui-même n’envoie aucune requête sur le réseau. Une copie venant
+  d’une boutique d’applications demande à cette boutique si vous l’avez achetée, et le prix.
 - Votre carnet reste sur votre appareil. Quelque chose n’en sort que lorsque
   vous l’envoyez : vous exportez une sauvegarde ou un fichier de synchronisation, ou vous appuyez
   sur un bouton comme Appeler ou Voir sur une carte. La sauvegarde propre à votre
@@ -138,13 +139,19 @@ FriendButlr ne peuvent pas voir votre carnet et ne pourraient le remettre à per
 
 FriendButlr est payant après un essai gratuit. Une copie de Google Play ou du
 Microsoft Store demande à cette boutique si vous avez acheté la version
-complète : à l’ouverture, et quand vous appuyez sur Acheter ou Restaurer
-l’achat. La boutique répond à partir de votre propre compte, selon sa propre
+complète, et son prix : à l’ouverture, quand vous ouvrez les Paramètres, et quand
+vous appuyez sur Acheter ou Restaurer l’achat. La boutique répond à partir de votre propre compte, selon sa propre
 politique de confidentialité. FriendButlr n’envoie rien d’autre avec cette
 question, et rien de votre carnet. Une copie qui ne vient pas d’une boutique ne
 demande rien. Le jour où l’essai a commencé, et le fait qu’un achat a été
 trouvé, sont conservés sur l’appareil uniquement, et ne figurent ni dans les
 sauvegardes ni dans le fichier de synchronisation.
+
+Dans la copie du Microsoft Store, FriendButlr interroge Windows, et Windows
+interroge Microsoft par internet, avec le compte Microsoft que vous utilisez
+dans la boutique. Vous payez dans la fenêtre de la boutique elle-même.
+FriendButlr apprend seulement si l’achat a abouti : il ne voit jamais votre nom,
+votre compte ni votre moyen de paiement.
 
 ## Connexions réseau
 
@@ -159,7 +166,8 @@ en envoie quelques-unes :
 - **App Android** : les fichiers de l’app sont dans l’app, donc rien n’est
   téléchargé quand elle fonctionne.
 - **App Windows** : les fichiers de l’app sont dans l’app, et elle ne se met pas à jour
-  toute seule. Elle repose sur Electron, qui inclut le moteur de navigateur
+  toute seule. Dans la copie du Microsoft Store, Windows interroge la boutique sur
+  votre achat et le prix, comme décrit plus haut. Elle repose sur Electron, qui inclut le moteur de navigateur
   Chromium. Le correcteur orthographique de Chromium peut télécharger un fichier de dictionnaire pour votre
   langue depuis les serveurs de Google. Cette requête ne contient pas ce que vous
   tapez. Cela n’a pas été mesuré sur un PC Windows.

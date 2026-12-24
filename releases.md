@@ -10,6 +10,12 @@ What changed in each version, newest first.
 
 FriendButlr is not in the app stores yet. [Get the app](../get/) says where each version stands.
 
+## 0.2.3
+
+*Released 24 December 2026*
+
+- In the copy from the Microsoft Store, Buy now opens the Store's own purchase window, with the price as the Store shows it for your country, and Restore purchase asks the Store whether you already own the full version. Buying is a one-off, and once bought it stays the full version offline too. If you buy FriendButlr on its Store page instead of trying it first, it is the full version from the start. The privacy policy says what is asked and when: nothing from your notebook is sent.
+
 ## 0.2.2
 
 *Released 24 December 2026*

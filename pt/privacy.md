@@ -12,13 +12,14 @@ description: "FriendButlr's privacy policy: no account, no FriendButlr server, n
 > Esta é uma tradução. A versão em inglês é a que vale; esta tradução pode
 > estar desatualizada em relação a ela.
 
-Última atualização em 20 de dezembro de 2026. Este texto descreve o FriendButlr 0.2.2.
+Última atualização em 24 de dezembro de 2026. Este texto descreve o FriendButlr 0.2.3.
 
 ## Privacidade em resumo
 
 - Sem conta e sem servidor do FriendButlr.
 - Sem estatísticas de uso, publicidade ou relatórios de falhas.
-- O código do próprio app não faz nenhuma conexão com a internet.
+- O código do próprio app não faz nenhuma conexão com a internet. Uma cópia de
+  uma loja de apps pergunta a essa loja se você a comprou, e o preço.
 - Seu caderno fica no seu dispositivo. Algo só sai dele quando você o
   envia: quando exporta um backup ou um arquivo de sincronização, ou toca em
   um botão como Ligar ou Abrir no mapa. O backup do próprio dispositivo
@@ -146,13 +147,19 @@ rastreamento. As pessoas que fazem o FriendButlr não conseguem ver seu caderno
 e não teriam como entregá-lo a ninguém.
 
 O FriendButlr é pago depois de um teste grátis. Uma cópia do Google Play ou da
-Microsoft Store pergunta a essa loja se você comprou a versão completa: ao
-abrir, e quando você toca em Comprar ou Restaurar compra. A loja responde a
+Microsoft Store pergunta a essa loja se você comprou a versão completa, e o
+preço dela: ao abrir, quando você abre Ajustes, e quando toca em Comprar ou
+Restaurar compra. A loja responde a
 partir da sua própria conta da loja, conforme a política de privacidade dela.
 O FriendButlr não envia mais nada com a pergunta, nem nada do seu caderno. Uma
 cópia que não vem de uma loja não pergunta nada. O dia em que o teste começou,
 e se uma compra foi encontrada, ficam só no dispositivo, e não estão nos
 backups nem no arquivo de sincronização.
+
+Na cópia da Microsoft Store, o FriendButlr pergunta ao Windows, e o Windows
+pergunta à Microsoft pela internet, com a conta da Microsoft que você usa na
+loja. Você paga na janela da própria loja. O FriendButlr só fica sabendo se a
+compra deu certo: nunca vê seu nome, sua conta nem como você pagou.
 
 ## Conexões com a internet
 
@@ -167,7 +174,8 @@ software dentro do qual ele roda faz algumas:
 - **App para Android**: os arquivos do app estão dentro do app, então nada é
   baixado enquanto ele roda.
 - **App para Windows**: os arquivos do app estão dentro do app, e ele não se
-  atualiza sozinho. Ele é feito com o Electron, que inclui o mecanismo do
+  atualiza sozinho. Na cópia da Microsoft Store, o Windows pergunta à loja
+  sobre a sua compra e o preço, como descrito acima. Ele é feito com o Electron, que inclui o mecanismo do
   navegador Chromium. O corretor ortográfico do Chromium pode baixar um
   arquivo de dicionário para o seu idioma dos servidores do Google. Essa
   conexão não contém o que você digita. Isso ainda não foi medido em um PC
